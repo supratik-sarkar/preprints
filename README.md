@@ -31,3 +31,4 @@ The purpose of this repository is to provide a stable, timestamped, and easily a
 - Source code, private experiments, benchmark harnesses, and internal artifacts are maintained separately.
 - Manuscripts may be updated over time as public revisions become available.
 - For questions or collaborations, please contact me through the links on my GitHub profile.
+<!-- PR workflow test: branch-based update. -->
