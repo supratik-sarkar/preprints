@@ -9,3 +9,6 @@ PCG-MAS studies proof-carrying generation for externally auditable multi-agent L
 - `manuscript.pdf` — latest public manuscript, once released.
 - `metadata.bib` — BibTeX citation metadata.
 - `versions/` — archived public manuscript versions.
+
+## Versions
+- `versions/PCG_arXiv_v1.pdf` — arXiv v1 manuscript snapshot.
