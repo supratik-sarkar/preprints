@@ -1,14 +1,8 @@
-# PCG-MAS: Proof-Carrying Generation for Multi-Agent Systems
+# PCG-MAS
 
-This folder will contain public manuscript versions and citation metadata for the PCG-MAS project.
+**Proof-carrying generation for multi-agent systems**
+Supratik Sarkar, Kushal Bose and Swagatam Das. 2026.
 
-PCG-MAS studies proof-carrying generation for externally auditable multi-agent LLM systems, where accepted claims are linked to committed evidence, replayable execution traces, execution-policy checks, entailment checks, calibrated risk, and responsibility diagnostics.
+There is no public manuscript yet. [BibTeX](metadata.bib) · [Code](https://github.com/supratik-sarkar/proof-carrying-multi-agents)
 
-## Contents
-
-- `manuscript.pdf` — latest public manuscript, once released.
-- `metadata.bib` — BibTeX citation metadata.
-- `versions/` — archived public manuscript versions.
-
-## Versions
-- `versions/PCG_arXiv_v1.pdf` — arXiv v1 manuscript snapshot.
+Agents that work together retrieve documents, call tools and pass results on. This work asks each accepted answer to carry the evidence it used, steps that can be run again, the rules the agents had to follow, and an estimate of the remaining risk. Anyone can then check the answer without trusting the agents.
